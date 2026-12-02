@@ -1,0 +1,22 @@
+[
+  {
+    "name": "01-cover-mirrorword.jpg",
+    "query": "?shot=start&seed=1",
+    "caption": "MIRRORWORD poster cover: Hero Rule Line, compact how-to-play strip, and live Round 2 (KAYAK) mid-play with glowing golden twin arcs filling both mirrored slots at once."
+  },
+  {
+    "name": "02-round-in-progress.jpg",
+    "query": "?shot=play&seed=2",
+    "caption": "Round 3 (LEVEL) mid-play feedback: locked emerald outer mirror pair (L-L) contrasted against a scorched crimson inner pair (R-R) bursting with embers and -1 heart warning."
+  },
+  {
+    "name": "03-round-complete.jpg",
+    "query": "?shot=end&seed=3",
+    "caption": "Round 4 (RACECAR) complete: all 7 letters illuminated across the golden mirror axis with PALINDROME! triumph banner, score breakdown, streak bonus, and Next Round button."
+  },
+  {
+    "name": "04-seven-letter.jpg",
+    "query": "?shot=seven&seed=4",
+    "caption": "Round 5 finale (ROTATOR): 7-letter palindrome challenge with prism-cyan Hint reveal (-15 pts), molten-gold mirrored pair, and active x4 streak multiplier."
+  }
+]
