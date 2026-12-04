@@ -1138,7 +1138,7 @@ function drawEndSummaryOverlay(ctx, state, regions) {
   ctx.fillStyle = PALETTE.ivory;
   ctx.fillText(
     isVictory
-      ? `All 5 Palindromes Reflected · Final Score ${state.score} · Best Streak ×${state.bestStreak}`
+      ? `All 5 Palindromes Reflected · Final Score ${state.score} · Best Streak ×${state.bestStreak}${state.totalHintsUsed > 0 ? ` · ${state.totalHintsUsed} MIRROR HINT` : ''}`
       : `The Palindrome Was ${state.puzzle.word} · Final Score ${state.score}`,
     CANVAS.width / 2,
     y + 104,
@@ -1160,6 +1160,26 @@ function drawEndSummaryOverlay(ctx, state, regions) {
     ctx.font = `800 18px ${FONTS.serif}`;
     ctx.fillStyle = solved ? PALETTE.goldBright : PALETTE.tealMuted;
     ctx.fillText(solved ? solved.word : `ROUND ${i + 1} (${state.rounds[i].word})`, x + 68, rowY + 19.5);
+
+    // The summary sits above the board, so a spent Mirror Hint would be hidden by the panel.
+    // Keep the trace on screen: a row that used a hint carries a prism-cyan chip, so the
+    // hint the player actually paid for still reads in the final screenshot.
+    if (solved && solved.hintsUsed > 0) {
+      const chipText = `◈ HINT −${SCORING.hintPenalty}`;
+      ctx.font = `800 13px ${FONTS.sans}`;
+      const chipW = ctx.measureText(chipText).width + 24;
+      const chipX = x + w - 68 - 96 - chipW;
+      drawRoundedRect(ctx, chipX, rowY + 8.5, chipW, 21, 6);
+      ctx.fillStyle = '#0b3444';
+      ctx.fill();
+      ctx.strokeStyle = PALETTE.cyanBright;
+      ctx.lineWidth = 1.2;
+      ctx.stroke();
+      ctx.textAlign = 'center';
+      ctx.fillStyle = PALETTE.cyanBright;
+      ctx.fillText(chipText, chipX + chipW / 2, rowY + 19.5);
+      ctx.textAlign = 'left';
+    }
 
     ctx.textAlign = 'right';
     ctx.font = `700 15px ${FONTS.sans}`;

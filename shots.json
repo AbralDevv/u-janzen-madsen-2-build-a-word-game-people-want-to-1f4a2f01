@@ -2,21 +2,21 @@
   {
     "name": "01-cover-mirrorword.jpg",
     "query": "?shot=start&seed=1",
-    "caption": "MIRRORWORD poster cover: Hero Rule Line, compact how-to-play strip, and live Round 2 (KAYAK) mid-play with glowing golden twin arcs filling both mirrored slots at once."
+    "caption": "MIRRORWORD cover: hero rule line, three-step how-to strip, and live Round 2 (KAYAK) mid-play where one rack pick fills both mirrored slots across the golden axis."
   },
   {
     "name": "02-round-in-progress.jpg",
     "query": "?shot=play&seed=2",
-    "caption": "Round 3 (LEVEL) mid-play feedback: locked emerald outer mirror pair (L-L) contrasted against a scorched crimson inner pair (R-R) bursting with embers and -1 heart warning."
+    "caption": "Round 3 (LEVEL) mid-play feedback: locked emerald outer pair (L-L) beside a scorched crimson inner pair (R-R) bursting with embers, two of three hearts left, and the CHECK button switched to FIX RED PAIR."
   },
   {
     "name": "03-round-complete.jpg",
     "query": "?shot=end&seed=3",
-    "caption": "Round 4 (RACECAR) complete: all 7 letters illuminated across the golden mirror axis with PALINDROME! triumph banner, score breakdown, streak bonus, and Next Round button."
+    "caption": "Round 4 (RACECAR) solved: all seven letters mirrored green across the axis, PALINDROME! banner with base/time/streak breakdown, and the NEXT ROUND button, still on two hearts after the Round 3 scorch."
   },
   {
-    "name": "04-seven-letter.jpg",
-    "query": "?shot=seven&seed=4",
-    "caption": "Round 5 finale (ROTATOR): 7-letter palindrome challenge with prism-cyan Hint reveal (-15 pts), molten-gold mirrored pair, and active x4 streak multiplier."
+    "name": "04-victory.jpg",
+    "query": "?shot=victory&seed=5",
+    "caption": "MIRROR HALL MASTERED end screen: all five palindromes and their points, final score and best streak, the Round 5 Mirror Hint trace kept in the summary (HINT chip on the ROTATOR row), and PLAY NEW RUN."
   }
 ]
